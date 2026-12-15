@@ -34,6 +34,12 @@ User-visible changes usually require checking the tests in `../rezerwo-e2e`.
 
 Do not look up or start the Docker LSP at the beginning of a task. Wait until the participant asks for LSP. Then follow that command, or the Docker instructions in `../../AGENTS.md`. Do not copy those instructions here.
 
+## OpenWiki
+
+The workshop wiki is available through the `openwiki` MCP server (`http://127.0.0.1:8787/mcp`, wiki `workshop`), once the participant has connected it.
+Use `openwiki_search` to find pages and `openwiki_read` to read them. Cite the page and section when you use a rule from the wiki.
+Known page: `openwiki/week-policy.md`, section `finance-week` - the finance week policy for REZ-101.
+
 ## Week policy
 
 Do not answer the open question in `.plans/REZ-101.md` from Git history, from `.docker` service data, or from a local wiki snapshot. The policy source is only the OpenWiki MCP connection, after the participant asks to add it.
